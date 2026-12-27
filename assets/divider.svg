@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="70" viewBox="0 0 940 70" preserveAspectRatio="none">
+<defs><linearGradient id="dv" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="940" y2="0" spreadMethod="repeat">
+<stop offset="0%" stop-color="#a78bfa"/><stop offset="50%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#fbbf24"/></linearGradient></defs>
+<g><path d="M0,35 Q58.75,21 117.5,35 Q176.25,49 235.0,35 Q293.75,21 352.5,35 Q411.25,49 470.0,35 Q528.75,21 587.5,35 Q646.25,49 705.0,35 Q763.75,21 822.5,35 Q881.25,49 940.0,35 Q998.75,21 1057.5,35 Q1116.25,49 1175.0,35 Q1233.75,21 1292.5,35 Q1351.25,49 1410.0,35 Q1468.75,21 1527.5,35 Q1586.25,49 1645.0,35 Q1703.75,21 1762.5,35 Q1821.25,49 1880.0,35" fill="none" stroke="url(#dv)" stroke-width="2.2" opacity="0.75"/>
+  <animateTransform attributeName="transform" type="translate" from="0 0" to="-117.5 0" dur="5s" repeatCount="indefinite"/></g>
+<g><path d="M0,35 Q58.75,15 117.5,35 Q176.25,55 235.0,35 Q293.75,15 352.5,35 Q411.25,55 470.0,35 Q528.75,15 587.5,35 Q646.25,55 705.0,35 Q763.75,15 822.5,35 Q881.25,55 940.0,35 Q998.75,15 1057.5,35 Q1116.25,55 1175.0,35 Q1233.75,15 1292.5,35 Q1351.25,55 1410.0,35 Q1468.75,15 1527.5,35 Q1586.25,55 1645.0,35 Q1703.75,15 1762.5,35 Q1821.25,55 1880.0,35" fill="none" stroke="#30363d" stroke-width="2"/>
+  <animateTransform attributeName="transform" type="translate" from="-117.5 0" to="0 0" dur="8s" repeatCount="indefinite"/></g>
+<circle cx="470" cy="35" r="3.5" fill="#fbbf24"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></circle>
+</svg>
