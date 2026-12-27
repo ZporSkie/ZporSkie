@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><path d="M12.5 11 q1.4 -2.2 0 -4.2" stroke="#8b949e" stroke-width="1.5" fill="none" stroke-linecap="round">
+  <animate attributeName="opacity" values="0.9;0.1;0.9" dur="1.9s" repeatCount="indefinite"/></path>
+<path d="M18 11 q1.4 -2.2 0 -4.2" stroke="#8b949e" stroke-width="1.5" fill="none" stroke-linecap="round">
+  <animate attributeName="opacity" values="0.1;0.9;0.1" dur="1.9s" repeatCount="indefinite"/></path>
+<path d="M9 13.5 h14 v7 a5 5 0 0 1 -5 5 h-4 a5 5 0 0 1 -5 -5 Z" fill="#161b22" stroke="#fbbf24" stroke-width="1.6"/>
+<rect x="10.8" y="15" width="10.4" height="2.2" rx="1.1" fill="#7c4a1e">
+  <animate attributeName="opacity" values="1;0.7;1" dur="3s" repeatCount="indefinite"/></rect>
+<path d="M23 15.5 q4 1 0 4.5" stroke="#fbbf24" stroke-width="1.6" fill="none"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="2.6s" repeatCount="indefinite"/></svg>
