@@ -51,12 +51,12 @@
 <div align="center">
   <table>
     <tr>
-      <td width="50%"><img src="https://github-readme-stats.vercel.app/api?username=ZporSkie&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=E6EDF3&include_all_commits=true&count_private=true" width="100%" alt="stats" /></td>
+      <td width="50%"><img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/card-stats.svg" width="100%" alt="github stats" /></td>
       <td width="50%"><img src="https://streak-stats.demolab.com?user=ZporSkie&hide_border=true&background=0D1117&ring=A78BFA&fire=FBBF24&currStreakLabel=E6EDF3&sideLabels=E6EDF3&currStreakNum=22D3EE&sideNums=E6EDF3&dates=8B949E" width="100%" alt="streak" /></td>
     </tr>
     <tr>
-      <td width="50%"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=ZporSkie&layout=donut&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E6EDF3&icon_color=22D3EE&langs_count=8" width="100%" alt="top languages" /></td>
-      <td width="50%"><img src="https://github-readme-activity-graph.vercel.app/graph?username=ZporSkie&bg_color=0D1117&color=E6EDF3&line=A78BFA&point=22D3EE&area=true&area_color=A78BFA&hide_border=true" width="100%" alt="activity graph" /></td>
+      <td width="50%"><img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/card-langs.svg" width="100%" alt="bahasa yang dipakai" /></td>
+      <td width="50%"><img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/card-activity.svg" width="100%" alt="aktivitas ngoding" /></td>
     </tr>
   </table>
 </div>
