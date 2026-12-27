@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><text x="15" y="21.5" font-family="'Courier New', monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#22d3ee">&lt;/&gt;</text>
+<rect x="24" y="10" width="2.5" height="12" fill="#a78bfa"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.3s" repeatCount="indefinite"/></rect><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="2.6s" repeatCount="indefinite"/></svg>
