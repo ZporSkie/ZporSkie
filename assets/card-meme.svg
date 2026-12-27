@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="165" viewBox="0 0 300 165" role="img" aria-label="RANDOMMEME">
+<defs>
+  <linearGradient id="sRANDOMMEME" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="50%" stop-color="#ffffff" stop-opacity="0.13"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+  <clipPath id="cRANDOMMEME"><rect x="1" y="1" width="298" height="163" rx="17"/></clipPath>
+</defs>
+<rect x="1" y="1" width="298" height="163" rx="17" fill="#0d1117" stroke="#30363d" stroke-width="1.6"/>
+<ellipse cx="150" cy="30" rx="130" ry="26" fill="#fbbf24" opacity="0.10">
+  <animate attributeName="opacity" values="0.06;0.14;0.06" dur="3.4s" repeatCount="indefinite"/></ellipse>
+<g clip-path="url(#cRANDOMMEME)"><rect x="-70" y="0" width="60" height="165" fill="url(#sRANDOMMEME)" transform="skewX(-18)">
+  <animateTransform attributeName="transform" type="translate" additive="sum" from="-30 0" to="400 0" dur="4.2s" repeatCount="indefinite"/></rect></g>
+<circle cx="24" cy="30" r="4" fill="#fbbf24"><animate attributeName="r" values="3;4.8;3" dur="1.7s" repeatCount="indefinite"/></circle>
+<text x="38" y="36" font-family="'Courier New', monospace" font-size="18" font-weight="bold" letter-spacing="1" fill="#e6edf3">RANDOMMEME</text>
+<text x="22" y="62" font-family="Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8b949e">Koleksi jokes &amp; meme Indonesia,</text>
+<text x="22" y="81" font-family="Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8b949e">bahan bakar endpoint randmeme</text>
+<text x="22" y="100" font-family="Arial, 'Segoe UI', sans-serif" font-size="12" fill="#8b949e">biar user gak gabut doang</text>
+<rect x="22" y="126" width="41.8" height="18" rx="9" fill="none" stroke="#fbbf24" stroke-width="1.2" opacity="0.8"/>
+<text x="33" y="138.5" font-family="'Courier New', monospace" font-size="10" fill="#fbbf24">FUN</text>
+<rect x="71.8" y="126" width="61.599999999999994" height="18" rx="9" fill="none" stroke="#a78bfa" stroke-width="1.2" opacity="0.8"/>
+<text x="82.8" y="138.5" font-family="'Courier New', monospace" font-size="10" fill="#a78bfa">PUBLIC</text>
+<rect x="141.39999999999998" y="126" width="48.4" height="18" rx="9" fill="none" stroke="#22d3ee" stroke-width="1.2" opacity="0.8"/>
+<text x="152.39999999999998" y="138.5" font-family="'Courier New', monospace" font-size="10" fill="#22d3ee">JSON</text>
+</svg>
