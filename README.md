@@ -1,4 +1,7 @@
 <!-- ================= ZporSkie — dibikin 27/12/2026 ================= -->
+<!-- KARYA ORISINAL: github.com/ZporSkie — dibikin capek-capek pake kopi + tengah malem, jangan asal colong ya bestie -->
+<!-- ZPOR-ID: ZPORSKIE-2712-PROFILE-v2 | rev 27/12/2026 | pemilik resmi: ZporSkie (id 368448190) -->
+<!-- Nyalin tanpa izin = laporan DMCA ke GitHub. Mikir dulu sebelum ctrl+c ctrl+v. -->
 
 <!-- ============ BANNER ============ -->
 <div align="center">
@@ -23,7 +26,7 @@
         <img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/avatar-ring.svg" width="270" alt="foto ZporSkie" />
       </a>
       <br />
-      <sub>orangnya yang di foto itu — <b>NO AI, bukan gw</b> wkwk</sub>
+      <sub><b>ZporSkie</b> Bismillah Sukses</sub>
     </td>
     <td width="56%" valign="middle">
 
@@ -31,7 +34,7 @@
 <img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/icons/idflag.svg" width="20" align="absmiddle" /> Nongkrong &amp; ngoding dari <b>Indonesia</b><br><br>
 <img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/icons/code.svg" width="20" align="absmiddle" /> Lagi gas-gasnya belajar jadi <b>programmer beneran</b> — otodidak, pelan tapi makin jago<br><br>
 <img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/icons/gear.svg" width="20" align="absmiddle" /> Demen banget ngulik <b>backend</b>: REST API, scraper, automation, server<br><br>
-<img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/icons/rocket.svg" width="20" align="absmiddle" /> Project utama: <b>api-zporskie</b> — 16 kategori, <b>195+ endpoint</b>, jalan di Vercel<br><br>
+<img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/icons/rocket.svg" width="20" align="absmiddle" /> Project utama: <b>api-zporskie</b> — 16 kategori, <b>195+ endpoint</b><br><br>
 <img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/icons/laptop.svg" width="20" align="absmiddle" /> Website: <b><a href="https://rflie.my.id">rflie.my.id</a></b><br><br>
 <img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/icons/music.svg" width="20" align="absmiddle" /> Ritual wajib: muter playlist dulu, baru buka VS Code<br><br>
 <img src="https://cdn.jsdelivr.net/gh/ZporSkie/ZporSkie@main/assets/icons/coffee.svg" width="20" align="absmiddle" /> Bahan bakar: kopi + ide yang dateng nengah malem
@@ -91,3 +94,4 @@
   <a href="https://github.com/ZporSkie?tab=followers"><img src="https://img.shields.io/github/followers/ZporSkie?label=FOLLOWERS&style=for-the-badge&color=A78BFA" alt="followers" /></a>
   <a href="https://github.com/ZporSkie"><img src="https://komarev.com/ghpvc/?username=ZporSkie&label=PENGUNJUNG&color=blueviolet&style=for-the-badge" alt="pengunjung" /></a>
 </div>
+<!-- ZPOR-ID: ZPORSKIE-2712-PROFILE-v2 — profile + semua aset = karya github.com/ZporSkie, 27/12/2026. Colong = DMCA. -->
